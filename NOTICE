@@ -1,0 +1,5 @@
+Infoblox NIOS IPAM provider for Aria Automation
+Copyright 2026 Michael Cassidy
+
+Includes files from the VMware Aria Automation Third-Party IPAM SDK 1.1.0,
+Copyright (c) 2020 VMware, Inc., licensed under the Apache License, Version 2.0.

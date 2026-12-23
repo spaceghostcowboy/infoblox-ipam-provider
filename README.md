@@ -60,3 +60,7 @@ docker run --rm --platform linux/amd64 -v "$PWD:/w:ro" python:3.10-slim python /
 The version is set in `scripts/build.py`. Code is in `src/common/nios`; `src/actions` holds a thin entry point per operation.
 
 `src/common/vra_ipam_utils`, `package/abx`, `package/endpoint-schema.json` and `package/logo.png` come from VMware's IPAM SDK 1.1.0. Copyright VMware, Inc.; the SDK's source files are marked Apache License 2.0 ([full text](src/common/vra_ipam_utils/LICENSE)). `ipam.py` has one fix, noted in its header; the action descriptors and endpoint form are adapted.
+
+## License
+
+[Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for the parts that come from VMware's SDK.
