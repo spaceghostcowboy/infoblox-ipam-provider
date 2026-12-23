@@ -1,0 +1,21 @@
+---
+exportVersion: "1"
+exportId: "@provider.name@_ValidateEndpoint"
+name: "@provider.name@_ValidateEndpoint"
+runtime: "python"
+runtimeVersion: "3.10"
+entrypoint: "source.handler"
+inputs:
+  authCredentialsLink: "/core/auth/credentials/13c9cbade08950755898c4b89c4a0"
+  endpointProperties:
+    hostName: "infoblox.example.com"
+timeoutSeconds: 600
+deploymentTimeoutSeconds: 600
+actionType: "SCRIPT"
+configuration:
+  const-providers:
+  - ""
+  const_azure-system_managed_identity: false
+actionTemplateName: "Custom script"
+actionTemplateNamespace: "com.vmware.automation.abx"
+memoryInMB: 600

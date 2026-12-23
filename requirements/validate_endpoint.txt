@@ -1,0 +1,6 @@
+# The SDK uses these to fetch an untrusted certificate so the administrator can accept it.
+pyOpenSSL==21.0.0
+cryptography==3.4.8
+cffi==1.16.0
+pycparser==2.22
+six==1.16.0
